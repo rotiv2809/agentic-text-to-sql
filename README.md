@@ -1,6 +1,6 @@
-# Projet_Statapp
+# Agentic Text-to-SQL
 
-StatApp is a local Text-to-SQL chatbot built on top of a SQLite database containing three core business tables: `clients`, `dossiers`, and `transactions`.
+A local Text-to-SQL chatbot built on top of a SQLite database containing three core business tables: `clients`, `dossiers`, and `transactions`.
 
 The application turns a natural-language question into:
 
